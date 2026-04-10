@@ -41,7 +41,7 @@ class CriticEvaluation(BaseModel):
 
 def get_llm(temperature=0.2):
     if os.environ.get("GROQ_API_KEY"):
-        return ChatGroq(model_name="llama3-70b-8192", temperature=temperature)
+        return ChatGroq(model_name="llama-3.3-70b-versatile", temperature=temperature)
     return None
 
 def gather_data_node(state: GraphState):
@@ -54,7 +54,7 @@ def gather_data_node(state: GraphState):
         history.append(f"[{iterations+1}] Deep Web Research Executed")
         info = deep_research_tool(country)
         
-    return {"gathered_info": info, "iterations": iterations + 1, "history": history}
+    return {"gathered_info": info, "history": history}
 
 def ml_forecast_node(state: GraphState):
     country = state.get("country")
@@ -159,9 +159,9 @@ def critic_evaluator_node(state: GraphState):
         conf = res.get("confidence", 50)
         feedback = res.get("feedback", "")
         history.append(f"Critic Confidence: {conf}%")
-        return {"confidence_score": conf, "critic_feedback": feedback, "history": history}
+        return {"confidence_score": conf, "critic_feedback": feedback, "history": history, "iterations": state.get("iterations", 0) + 1}
     except Exception as e:
-        return {"confidence_score": 50, "critic_feedback": str(e)}
+        return {"confidence_score": 50, "critic_feedback": str(e), "iterations": state.get("iterations", 0) + 1}
 
 def should_continue(state: GraphState) -> Literal["draft_prediction", "END"]:
     # Loop Condition

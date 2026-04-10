@@ -17,3 +17,7 @@ xgboost
 scikit-learn
 pandas
 numpy
+
+# System dependencies required for MacOS users (XGBoost support):
+# 1. Using Conda: conda install -c conda-forge llvm-openmp
+# 2. Using Homebrew: brew install libomp
