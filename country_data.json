@@ -1,0 +1,1241 @@
+{
+  "Afghanistan": {
+    "disaster_prob": 15,
+    "war_prob": 21,
+    "health_risk": 50,
+    "air_quality_risk": 73,
+    "last_updated": "2026-04-11T20:19:49.415382"
+  },
+  "Angola": {
+    "disaster_prob": 17,
+    "war_prob": 3,
+    "health_risk": 60,
+    "air_quality_risk": 21,
+    "last_updated": "2026-04-11T20:19:49.416550"
+  },
+  "Albania": {
+    "disaster_prob": 28,
+    "war_prob": 5,
+    "health_risk": 33,
+    "air_quality_risk": 10,
+    "last_updated": "2026-04-11T20:19:49.416961"
+  },
+  "United Arab Emirates": {
+    "disaster_prob": 39,
+    "war_prob": 10,
+    "health_risk": 52,
+    "air_quality_risk": 63,
+    "last_updated": "2026-04-11T20:19:49.417165"
+  },
+  "Argentina": {
+    "disaster_prob": 5,
+    "war_prob": 12,
+    "health_risk": 58,
+    "air_quality_risk": 35,
+    "last_updated": "2026-04-11T20:19:49.417313"
+  },
+  "Armenia": {
+    "disaster_prob": 9,
+    "war_prob": 21,
+    "health_risk": 10,
+    "air_quality_risk": 29,
+    "last_updated": "2026-04-11T20:19:49.417476"
+  },
+  "Antarctica": {
+    "disaster_prob": 17,
+    "war_prob": 19,
+    "health_risk": 48,
+    "air_quality_risk": 80,
+    "last_updated": "2026-04-11T20:19:49.417656"
+  },
+  "French Southern and Antarctic Lands": {
+    "disaster_prob": 15,
+    "war_prob": 4,
+    "health_risk": 18,
+    "air_quality_risk": 67,
+    "last_updated": "2026-04-11T20:19:49.417811"
+  },
+  "Australia": {
+    "disaster_prob": 17,
+    "war_prob": 7,
+    "health_risk": 53,
+    "air_quality_risk": 22,
+    "last_updated": "2026-04-11T20:19:49.417970"
+  },
+  "Austria": {
+    "disaster_prob": 16,
+    "war_prob": 8,
+    "health_risk": 13,
+    "air_quality_risk": 74,
+    "last_updated": "2026-04-11T20:19:49.418161"
+  },
+  "Azerbaijan": {
+    "disaster_prob": 30,
+    "war_prob": 2,
+    "health_risk": 15,
+    "air_quality_risk": 70,
+    "last_updated": "2026-04-11T20:19:49.418405"
+  },
+  "Burundi": {
+    "disaster_prob": 30,
+    "war_prob": 8,
+    "health_risk": 20,
+    "air_quality_risk": 67,
+    "last_updated": "2026-04-11T20:19:49.418742"
+  },
+  "Belgium": {
+    "disaster_prob": 5,
+    "war_prob": 17,
+    "health_risk": 56,
+    "air_quality_risk": 66,
+    "last_updated": "2026-04-11T20:19:49.419037"
+  },
+  "Benin": {
+    "disaster_prob": 31,
+    "war_prob": 14,
+    "health_risk": 19,
+    "air_quality_risk": 41,
+    "last_updated": "2026-04-11T20:19:49.419357"
+  },
+  "Burkina Faso": {
+    "disaster_prob": 22,
+    "war_prob": 9,
+    "health_risk": 22,
+    "air_quality_risk": 70,
+    "last_updated": "2026-04-11T20:19:49.419656"
+  },
+  "Bangladesh": {
+    "disaster_prob": 12,
+    "war_prob": 8,
+    "health_risk": 39,
+    "air_quality_risk": 71,
+    "last_updated": "2026-04-11T20:19:49.419971"
+  },
+  "Bulgaria": {
+    "disaster_prob": 9,
+    "war_prob": 19,
+    "health_risk": 23,
+    "air_quality_risk": 31,
+    "last_updated": "2026-04-11T20:19:49.420316"
+  },
+  "The Bahamas": {
+    "disaster_prob": 21,
+    "war_prob": 9,
+    "health_risk": 58,
+    "air_quality_risk": 39,
+    "last_updated": "2026-04-11T20:19:49.420611"
+  },
+  "Bosnia and Herzegovina": {
+    "disaster_prob": 26,
+    "war_prob": 1,
+    "health_risk": 24,
+    "air_quality_risk": 54,
+    "last_updated": "2026-04-11T20:19:49.420910"
+  },
+  "Belarus": {
+    "disaster_prob": 37,
+    "war_prob": 9,
+    "health_risk": 10,
+    "air_quality_risk": 38,
+    "last_updated": "2026-04-11T20:19:49.421239"
+  },
+  "Belize": {
+    "disaster_prob": 36,
+    "war_prob": 24,
+    "health_risk": 18,
+    "air_quality_risk": 68,
+    "last_updated": "2026-04-11T20:19:49.421561"
+  },
+  "Bolivia": {
+    "disaster_prob": 7,
+    "war_prob": 12,
+    "health_risk": 35,
+    "air_quality_risk": 34,
+    "last_updated": "2026-04-11T20:19:49.421870"
+  },
+  "Brazil": {
+    "disaster_prob": 17,
+    "war_prob": 1,
+    "health_risk": 30,
+    "air_quality_risk": 39,
+    "last_updated": "2026-04-11T20:19:49.422213"
+  },
+  "Brunei": {
+    "disaster_prob": 5,
+    "war_prob": 14,
+    "health_risk": 47,
+    "air_quality_risk": 55,
+    "last_updated": "2026-04-11T20:19:49.422535"
+  },
+  "Bhutan": {
+    "disaster_prob": 33,
+    "war_prob": 7,
+    "health_risk": 49,
+    "air_quality_risk": 38,
+    "last_updated": "2026-04-11T20:19:49.422863"
+  },
+  "Botswana": {
+    "disaster_prob": 33,
+    "war_prob": 15,
+    "health_risk": 13,
+    "air_quality_risk": 68,
+    "last_updated": "2026-04-11T20:19:49.423208"
+  },
+  "Central African Republic": {
+    "disaster_prob": 9,
+    "war_prob": 1,
+    "health_risk": 60,
+    "air_quality_risk": 77,
+    "last_updated": "2026-04-11T20:19:49.423555"
+  },
+  "Canada": {
+    "disaster_prob": 7,
+    "war_prob": 7,
+    "health_risk": 26,
+    "air_quality_risk": 47,
+    "last_updated": "2026-04-11T20:19:49.423918"
+  },
+  "Switzerland": {
+    "disaster_prob": 24,
+    "war_prob": 24,
+    "health_risk": 41,
+    "air_quality_risk": 17,
+    "last_updated": "2026-04-11T20:19:49.424279"
+  },
+  "Chile": {
+    "disaster_prob": 14,
+    "war_prob": 15,
+    "health_risk": 54,
+    "air_quality_risk": 28,
+    "last_updated": "2026-04-11T20:19:49.424665"
+  },
+  "China": {
+    "disaster_prob": 22,
+    "war_prob": 15,
+    "health_risk": 23,
+    "air_quality_risk": 78,
+    "last_updated": "2026-04-11T20:19:49.425172"
+  },
+  "Ivory Coast": {
+    "disaster_prob": 15,
+    "war_prob": 13,
+    "health_risk": 60,
+    "air_quality_risk": 61,
+    "last_updated": "2026-04-11T20:19:49.425550"
+  },
+  "Cameroon": {
+    "disaster_prob": 9,
+    "war_prob": 21,
+    "health_risk": 30,
+    "air_quality_risk": 31,
+    "last_updated": "2026-04-11T20:19:49.425879"
+  },
+  "Democratic Republic of the Congo": {
+    "disaster_prob": 28,
+    "war_prob": 10,
+    "health_risk": 10,
+    "air_quality_risk": 63,
+    "last_updated": "2026-04-11T20:19:49.426250"
+  },
+  "Republic of the Congo": {
+    "disaster_prob": 16,
+    "war_prob": 25,
+    "health_risk": 44,
+    "air_quality_risk": 70,
+    "last_updated": "2026-04-11T20:19:49.426620"
+  },
+  "Colombia": {
+    "disaster_prob": 35,
+    "war_prob": 5,
+    "health_risk": 42,
+    "air_quality_risk": 24,
+    "last_updated": "2026-04-11T20:19:49.427191"
+  },
+  "Costa Rica": {
+    "disaster_prob": 25,
+    "war_prob": 20,
+    "health_risk": 28,
+    "air_quality_risk": 48,
+    "last_updated": "2026-04-11T20:19:49.427656"
+  },
+  "Cuba": {
+    "disaster_prob": 39,
+    "war_prob": 15,
+    "health_risk": 19,
+    "air_quality_risk": 72,
+    "last_updated": "2026-04-11T20:19:49.428084"
+  },
+  "Northern Cyprus": {
+    "disaster_prob": 33,
+    "war_prob": 16,
+    "health_risk": 40,
+    "air_quality_risk": 68,
+    "last_updated": "2026-04-11T20:19:49.428632"
+  },
+  "Cyprus": {
+    "disaster_prob": 37,
+    "war_prob": 1,
+    "health_risk": 51,
+    "air_quality_risk": 28,
+    "last_updated": "2026-04-11T20:19:49.429272"
+  },
+  "Czech Republic": {
+    "disaster_prob": 5,
+    "war_prob": 22,
+    "health_risk": 27,
+    "air_quality_risk": 35,
+    "last_updated": "2026-04-11T20:19:49.429871"
+  },
+  "Germany": {
+    "disaster_prob": 9,
+    "war_prob": 12,
+    "health_risk": 42,
+    "air_quality_risk": 28,
+    "last_updated": "2026-04-11T20:19:49.430454"
+  },
+  "Djibouti": {
+    "disaster_prob": 12,
+    "war_prob": 12,
+    "health_risk": 17,
+    "air_quality_risk": 31,
+    "last_updated": "2026-04-11T20:19:49.431072"
+  },
+  "Denmark": {
+    "disaster_prob": 40,
+    "war_prob": 1,
+    "health_risk": 37,
+    "air_quality_risk": 10,
+    "last_updated": "2026-04-11T20:19:49.431761"
+  },
+  "Dominican Republic": {
+    "disaster_prob": 22,
+    "war_prob": 11,
+    "health_risk": 56,
+    "air_quality_risk": 11,
+    "last_updated": "2026-04-11T20:19:49.432309"
+  },
+  "Algeria": {
+    "disaster_prob": 32,
+    "war_prob": 18,
+    "health_risk": 49,
+    "air_quality_risk": 12,
+    "last_updated": "2026-04-11T20:19:49.432752"
+  },
+  "Ecuador": {
+    "disaster_prob": 35,
+    "war_prob": 4,
+    "health_risk": 18,
+    "air_quality_risk": 55,
+    "last_updated": "2026-04-11T20:19:49.433242"
+  },
+  "Egypt": {
+    "disaster_prob": 34,
+    "war_prob": 13,
+    "health_risk": 41,
+    "air_quality_risk": 46,
+    "last_updated": "2026-04-11T20:19:49.433710"
+  },
+  "Eritrea": {
+    "disaster_prob": 15,
+    "war_prob": 18,
+    "health_risk": 59,
+    "air_quality_risk": 73,
+    "last_updated": "2026-04-11T20:19:49.434168"
+  },
+  "Spain": {
+    "disaster_prob": 18,
+    "war_prob": 18,
+    "health_risk": 28,
+    "air_quality_risk": 51,
+    "last_updated": "2026-04-11T20:19:49.434675"
+  },
+  "Estonia": {
+    "disaster_prob": 17,
+    "war_prob": 24,
+    "health_risk": 45,
+    "air_quality_risk": 21,
+    "last_updated": "2026-04-11T20:19:49.435173"
+  },
+  "Ethiopia": {
+    "disaster_prob": 27,
+    "war_prob": 20,
+    "health_risk": 56,
+    "air_quality_risk": 65,
+    "last_updated": "2026-04-11T20:19:49.435676"
+  },
+  "Finland": {
+    "disaster_prob": 34,
+    "war_prob": 5,
+    "health_risk": 20,
+    "air_quality_risk": 16,
+    "last_updated": "2026-04-11T20:19:49.436165"
+  },
+  "Fiji": {
+    "disaster_prob": 12,
+    "war_prob": 3,
+    "health_risk": 11,
+    "air_quality_risk": 26,
+    "last_updated": "2026-04-11T20:19:49.436581"
+  },
+  "Falkland Islands": {
+    "disaster_prob": 31,
+    "war_prob": 1,
+    "health_risk": 51,
+    "air_quality_risk": 44,
+    "last_updated": "2026-04-11T20:19:49.436995"
+  },
+  "France": {
+    "disaster_prob": 8,
+    "war_prob": 25,
+    "health_risk": 50,
+    "air_quality_risk": 23,
+    "last_updated": "2026-04-11T20:19:49.437414"
+  },
+  "Gabon": {
+    "disaster_prob": 38,
+    "war_prob": 22,
+    "health_risk": 38,
+    "air_quality_risk": 18,
+    "last_updated": "2026-04-11T20:19:49.437837"
+  },
+  "United Kingdom": {
+    "disaster_prob": 22,
+    "war_prob": 21,
+    "health_risk": 15,
+    "air_quality_risk": 72,
+    "last_updated": "2026-04-11T20:19:49.438261"
+  },
+  "Georgia": {
+    "disaster_prob": 8,
+    "war_prob": 6,
+    "health_risk": 11,
+    "air_quality_risk": 22,
+    "last_updated": "2026-04-11T20:19:49.438689"
+  },
+  "Ghana": {
+    "disaster_prob": 33,
+    "war_prob": 17,
+    "health_risk": 31,
+    "air_quality_risk": 53,
+    "last_updated": "2026-04-11T20:19:49.439374"
+  },
+  "Guinea": {
+    "disaster_prob": 18,
+    "war_prob": 20,
+    "health_risk": 60,
+    "air_quality_risk": 48,
+    "last_updated": "2026-04-11T20:19:49.439826"
+  },
+  "Gambia": {
+    "disaster_prob": 5,
+    "war_prob": 5,
+    "health_risk": 18,
+    "air_quality_risk": 15,
+    "last_updated": "2026-04-11T20:19:49.440210"
+  },
+  "Guinea Bissau": {
+    "disaster_prob": 31,
+    "war_prob": 5,
+    "health_risk": 34,
+    "air_quality_risk": 60,
+    "last_updated": "2026-04-11T20:19:49.440527"
+  },
+  "Equatorial Guinea": {
+    "disaster_prob": 15,
+    "war_prob": 19,
+    "health_risk": 60,
+    "air_quality_risk": 25,
+    "last_updated": "2026-04-11T20:19:49.440843"
+  },
+  "Greece": {
+    "disaster_prob": 33,
+    "war_prob": 4,
+    "health_risk": 36,
+    "air_quality_risk": 61,
+    "last_updated": "2026-04-11T20:19:49.441289"
+  },
+  "Greenland": {
+    "disaster_prob": 40,
+    "war_prob": 21,
+    "health_risk": 19,
+    "air_quality_risk": 35,
+    "last_updated": "2026-04-11T20:19:49.441763"
+  },
+  "Guatemala": {
+    "disaster_prob": 30,
+    "war_prob": 11,
+    "health_risk": 22,
+    "air_quality_risk": 37,
+    "last_updated": "2026-04-11T20:19:49.442247"
+  },
+  "Guyana": {
+    "disaster_prob": 39,
+    "war_prob": 16,
+    "health_risk": 25,
+    "air_quality_risk": 46,
+    "last_updated": "2026-04-11T20:19:49.442731"
+  },
+  "Honduras": {
+    "disaster_prob": 6,
+    "war_prob": 17,
+    "health_risk": 56,
+    "air_quality_risk": 28,
+    "last_updated": "2026-04-11T20:19:49.443224"
+  },
+  "Croatia": {
+    "disaster_prob": 8,
+    "war_prob": 18,
+    "health_risk": 20,
+    "air_quality_risk": 33,
+    "last_updated": "2026-04-11T20:19:49.443716"
+  },
+  "Haiti": {
+    "disaster_prob": 27,
+    "war_prob": 23,
+    "health_risk": 60,
+    "air_quality_risk": 10,
+    "last_updated": "2026-04-11T20:19:49.444184"
+  },
+  "Hungary": {
+    "disaster_prob": 34,
+    "war_prob": 25,
+    "health_risk": 33,
+    "air_quality_risk": 18,
+    "last_updated": "2026-04-11T20:19:49.444617"
+  },
+  "Indonesia": {
+    "disaster_prob": 6,
+    "war_prob": 25,
+    "health_risk": 10,
+    "air_quality_risk": 76,
+    "last_updated": "2026-04-11T20:19:49.445071"
+  },
+  "India": {
+    "disaster_prob": 10,
+    "war_prob": 9,
+    "health_risk": 22,
+    "air_quality_risk": 21,
+    "last_updated": "2026-04-11T20:19:49.445511"
+  },
+  "Ireland": {
+    "disaster_prob": 29,
+    "war_prob": 4,
+    "health_risk": 56,
+    "air_quality_risk": 73,
+    "last_updated": "2026-04-11T20:19:49.445967"
+  },
+  "Iran": {
+    "disaster_prob": 40,
+    "war_prob": 88,
+    "health_risk": 60,
+    "air_quality_risk": 65,
+    "last_updated": "2026-04-11T20:19:49.446412"
+  },
+  "Iraq": {
+    "disaster_prob": 32,
+    "war_prob": 20,
+    "health_risk": 53,
+    "air_quality_risk": 74,
+    "last_updated": "2026-04-11T20:19:49.446873"
+  },
+  "Iceland": {
+    "disaster_prob": 33,
+    "war_prob": 11,
+    "health_risk": 20,
+    "air_quality_risk": 60,
+    "last_updated": "2026-04-11T20:19:49.447340"
+  },
+  "Israel": {
+    "disaster_prob": 15,
+    "war_prob": 98,
+    "health_risk": 30,
+    "air_quality_risk": 35,
+    "last_updated": "2026-04-11T20:19:49.447831"
+  },
+  "Italy": {
+    "disaster_prob": 31,
+    "war_prob": 23,
+    "health_risk": 22,
+    "air_quality_risk": 51,
+    "last_updated": "2026-04-11T20:19:49.448220"
+  },
+  "Jamaica": {
+    "disaster_prob": 22,
+    "war_prob": 15,
+    "health_risk": 42,
+    "air_quality_risk": 23,
+    "last_updated": "2026-04-11T20:19:49.448597"
+  },
+  "Jordan": {
+    "disaster_prob": 33,
+    "war_prob": 20,
+    "health_risk": 21,
+    "air_quality_risk": 16,
+    "last_updated": "2026-04-11T20:19:49.449010"
+  },
+  "Japan": {
+    "disaster_prob": 29,
+    "war_prob": 23,
+    "health_risk": 23,
+    "air_quality_risk": 54,
+    "last_updated": "2026-04-11T20:19:49.449500"
+  },
+  "Kazakhstan": {
+    "disaster_prob": 14,
+    "war_prob": 5,
+    "health_risk": 54,
+    "air_quality_risk": 40,
+    "last_updated": "2026-04-11T20:19:49.449982"
+  },
+  "Kenya": {
+    "disaster_prob": 17,
+    "war_prob": 18,
+    "health_risk": 39,
+    "air_quality_risk": 35,
+    "last_updated": "2026-04-11T20:19:49.450473"
+  },
+  "Kyrgyzstan": {
+    "disaster_prob": 28,
+    "war_prob": 18,
+    "health_risk": 11,
+    "air_quality_risk": 33,
+    "last_updated": "2026-04-11T20:19:49.450965"
+  },
+  "Cambodia": {
+    "disaster_prob": 30,
+    "war_prob": 13,
+    "health_risk": 54,
+    "air_quality_risk": 80,
+    "last_updated": "2026-04-11T20:19:49.451465"
+  },
+  "South Korea": {
+    "disaster_prob": 21,
+    "war_prob": 13,
+    "health_risk": 20,
+    "air_quality_risk": 25,
+    "last_updated": "2026-04-11T20:19:49.451873"
+  },
+  "Kosovo": {
+    "disaster_prob": 38,
+    "war_prob": 3,
+    "health_risk": 32,
+    "air_quality_risk": 70,
+    "last_updated": "2026-04-11T20:19:49.452285"
+  },
+  "Kuwait": {
+    "disaster_prob": 37,
+    "war_prob": 8,
+    "health_risk": 28,
+    "air_quality_risk": 69,
+    "last_updated": "2026-04-11T20:19:49.452747"
+  },
+  "Laos": {
+    "disaster_prob": 13,
+    "war_prob": 19,
+    "health_risk": 27,
+    "air_quality_risk": 36,
+    "last_updated": "2026-04-11T20:19:49.453209"
+  },
+  "Lebanon": {
+    "disaster_prob": 17,
+    "war_prob": 20,
+    "health_risk": 34,
+    "air_quality_risk": 40,
+    "last_updated": "2026-04-11T20:19:49.453677"
+  },
+  "Liberia": {
+    "disaster_prob": 10,
+    "war_prob": 14,
+    "health_risk": 12,
+    "air_quality_risk": 45,
+    "last_updated": "2026-04-11T20:19:49.454151"
+  },
+  "Libya": {
+    "disaster_prob": 29,
+    "war_prob": 8,
+    "health_risk": 28,
+    "air_quality_risk": 12,
+    "last_updated": "2026-04-11T20:19:49.454626"
+  },
+  "Sri Lanka": {
+    "disaster_prob": 6,
+    "war_prob": 13,
+    "health_risk": 43,
+    "air_quality_risk": 77,
+    "last_updated": "2026-04-11T20:19:49.455109"
+  },
+  "Lesotho": {
+    "disaster_prob": 31,
+    "war_prob": 20,
+    "health_risk": 31,
+    "air_quality_risk": 57,
+    "last_updated": "2026-04-11T20:19:49.455596"
+  },
+  "Lithuania": {
+    "disaster_prob": 14,
+    "war_prob": 25,
+    "health_risk": 14,
+    "air_quality_risk": 79,
+    "last_updated": "2026-04-11T20:19:49.456072"
+  },
+  "Luxembourg": {
+    "disaster_prob": 38,
+    "war_prob": 13,
+    "health_risk": 17,
+    "air_quality_risk": 56,
+    "last_updated": "2026-04-11T20:19:49.456564"
+  },
+  "Latvia": {
+    "disaster_prob": 23,
+    "war_prob": 19,
+    "health_risk": 55,
+    "air_quality_risk": 28,
+    "last_updated": "2026-04-11T20:19:49.457060"
+  },
+  "Morocco": {
+    "disaster_prob": 16,
+    "war_prob": 6,
+    "health_risk": 17,
+    "air_quality_risk": 29,
+    "last_updated": "2026-04-11T20:19:49.457580"
+  },
+  "Moldova": {
+    "disaster_prob": 10,
+    "war_prob": 13,
+    "health_risk": 32,
+    "air_quality_risk": 48,
+    "last_updated": "2026-04-11T20:19:49.458111"
+  },
+  "Madagascar": {
+    "disaster_prob": 21,
+    "war_prob": 22,
+    "health_risk": 17,
+    "air_quality_risk": 12,
+    "last_updated": "2026-04-11T20:19:49.458648"
+  },
+  "Mexico": {
+    "disaster_prob": 31,
+    "war_prob": 5,
+    "health_risk": 32,
+    "air_quality_risk": 36,
+    "last_updated": "2026-04-11T20:19:49.459186"
+  },
+  "Macedonia": {
+    "disaster_prob": 6,
+    "war_prob": 25,
+    "health_risk": 17,
+    "air_quality_risk": 58,
+    "last_updated": "2026-04-11T20:19:49.459755"
+  },
+  "Mali": {
+    "disaster_prob": 13,
+    "war_prob": 19,
+    "health_risk": 49,
+    "air_quality_risk": 37,
+    "last_updated": "2026-04-11T20:19:49.460252"
+  },
+  "Myanmar": {
+    "disaster_prob": 24,
+    "war_prob": 13,
+    "health_risk": 55,
+    "air_quality_risk": 64,
+    "last_updated": "2026-04-11T20:19:49.460736"
+  },
+  "Montenegro": {
+    "disaster_prob": 25,
+    "war_prob": 6,
+    "health_risk": 35,
+    "air_quality_risk": 51,
+    "last_updated": "2026-04-11T20:19:49.461287"
+  },
+  "Mongolia": {
+    "disaster_prob": 19,
+    "war_prob": 23,
+    "health_risk": 21,
+    "air_quality_risk": 54,
+    "last_updated": "2026-04-11T20:19:49.461784"
+  },
+  "Mozambique": {
+    "disaster_prob": 8,
+    "war_prob": 19,
+    "health_risk": 25,
+    "air_quality_risk": 34,
+    "last_updated": "2026-04-11T20:19:49.462276"
+  },
+  "Mauritania": {
+    "disaster_prob": 25,
+    "war_prob": 8,
+    "health_risk": 25,
+    "air_quality_risk": 37,
+    "last_updated": "2026-04-11T20:19:49.462791"
+  },
+  "Malawi": {
+    "disaster_prob": 24,
+    "war_prob": 21,
+    "health_risk": 37,
+    "air_quality_risk": 66,
+    "last_updated": "2026-04-11T20:19:49.463297"
+  },
+  "Malaysia": {
+    "disaster_prob": 26,
+    "war_prob": 2,
+    "health_risk": 41,
+    "air_quality_risk": 57,
+    "last_updated": "2026-04-11T20:19:49.463803"
+  },
+  "Namibia": {
+    "disaster_prob": 12,
+    "war_prob": 10,
+    "health_risk": 43,
+    "air_quality_risk": 62,
+    "last_updated": "2026-04-11T20:19:49.464273"
+  },
+  "New Caledonia": {
+    "disaster_prob": 21,
+    "war_prob": 4,
+    "health_risk": 45,
+    "air_quality_risk": 61,
+    "last_updated": "2026-04-11T20:19:49.464759"
+  },
+  "Niger": {
+    "disaster_prob": 6,
+    "war_prob": 17,
+    "health_risk": 24,
+    "air_quality_risk": 18,
+    "last_updated": "2026-04-11T20:19:49.465308"
+  },
+  "Nigeria": {
+    "disaster_prob": 6,
+    "war_prob": 23,
+    "health_risk": 22,
+    "air_quality_risk": 62,
+    "last_updated": "2026-04-11T20:19:49.465900"
+  },
+  "Nicaragua": {
+    "disaster_prob": 26,
+    "war_prob": 11,
+    "health_risk": 51,
+    "air_quality_risk": 30,
+    "last_updated": "2026-04-11T20:19:49.466429"
+  },
+  "Netherlands": {
+    "disaster_prob": 13,
+    "war_prob": 17,
+    "health_risk": 41,
+    "air_quality_risk": 63,
+    "last_updated": "2026-04-11T20:19:49.466936"
+  },
+  "Norway": {
+    "disaster_prob": 34,
+    "war_prob": 3,
+    "health_risk": 50,
+    "air_quality_risk": 67,
+    "last_updated": "2026-04-11T20:19:49.467431"
+  },
+  "Nepal": {
+    "disaster_prob": 33,
+    "war_prob": 17,
+    "health_risk": 29,
+    "air_quality_risk": 69,
+    "last_updated": "2026-04-11T20:19:49.467955"
+  },
+  "New Zealand": {
+    "disaster_prob": 8,
+    "war_prob": 18,
+    "health_risk": 16,
+    "air_quality_risk": 56,
+    "last_updated": "2026-04-11T20:19:49.468467"
+  },
+  "Oman": {
+    "disaster_prob": 38,
+    "war_prob": 3,
+    "health_risk": 18,
+    "air_quality_risk": 27,
+    "last_updated": "2026-04-11T20:19:49.468970"
+  },
+  "Pakistan": {
+    "disaster_prob": 13,
+    "war_prob": 14,
+    "health_risk": 26,
+    "air_quality_risk": 62,
+    "last_updated": "2026-04-11T20:19:49.469478"
+  },
+  "Panama": {
+    "disaster_prob": 39,
+    "war_prob": 5,
+    "health_risk": 46,
+    "air_quality_risk": 44,
+    "last_updated": "2026-04-11T20:19:49.470003"
+  },
+  "Peru": {
+    "disaster_prob": 14,
+    "war_prob": 20,
+    "health_risk": 18,
+    "air_quality_risk": 56,
+    "last_updated": "2026-04-11T20:19:49.470729"
+  },
+  "Philippines": {
+    "disaster_prob": 14,
+    "war_prob": 24,
+    "health_risk": 24,
+    "air_quality_risk": 37,
+    "last_updated": "2026-04-11T20:19:49.471272"
+  },
+  "Papua New Guinea": {
+    "disaster_prob": 32,
+    "war_prob": 12,
+    "health_risk": 23,
+    "air_quality_risk": 12,
+    "last_updated": "2026-04-11T20:19:49.471797"
+  },
+  "Poland": {
+    "disaster_prob": 7,
+    "war_prob": 1,
+    "health_risk": 56,
+    "air_quality_risk": 37,
+    "last_updated": "2026-04-11T20:19:49.472309"
+  },
+  "Puerto Rico": {
+    "disaster_prob": 28,
+    "war_prob": 13,
+    "health_risk": 53,
+    "air_quality_risk": 67,
+    "last_updated": "2026-04-11T20:19:49.472817"
+  },
+  "North Korea": {
+    "disaster_prob": 33,
+    "war_prob": 13,
+    "health_risk": 18,
+    "air_quality_risk": 16,
+    "last_updated": "2026-04-11T20:19:49.473326"
+  },
+  "Portugal": {
+    "disaster_prob": 10,
+    "war_prob": 8,
+    "health_risk": 20,
+    "air_quality_risk": 18,
+    "last_updated": "2026-04-11T20:19:49.473825"
+  },
+  "Paraguay": {
+    "disaster_prob": 30,
+    "war_prob": 13,
+    "health_risk": 55,
+    "air_quality_risk": 77,
+    "last_updated": "2026-04-11T20:19:49.474328"
+  },
+  "Qatar": {
+    "disaster_prob": 12,
+    "war_prob": 18,
+    "health_risk": 55,
+    "air_quality_risk": 11,
+    "last_updated": "2026-04-11T20:19:49.474826"
+  },
+  "Romania": {
+    "disaster_prob": 14,
+    "war_prob": 8,
+    "health_risk": 23,
+    "air_quality_risk": 18,
+    "last_updated": "2026-04-11T20:19:49.475332"
+  },
+  "Russia": {
+    "disaster_prob": 20,
+    "war_prob": 90,
+    "health_risk": 50,
+    "air_quality_risk": 40,
+    "last_updated": "2026-04-11T20:19:49.475826"
+  },
+  "Rwanda": {
+    "disaster_prob": 21,
+    "war_prob": 16,
+    "health_risk": 11,
+    "air_quality_risk": 26,
+    "last_updated": "2026-04-11T20:19:49.476308"
+  },
+  "Western Sahara": {
+    "disaster_prob": 30,
+    "war_prob": 5,
+    "health_risk": 42,
+    "air_quality_risk": 40,
+    "last_updated": "2026-04-11T20:19:49.476788"
+  },
+  "Saudi Arabia": {
+    "disaster_prob": 37,
+    "war_prob": 12,
+    "health_risk": 42,
+    "air_quality_risk": 17,
+    "last_updated": "2026-04-11T20:19:49.477280"
+  },
+  "Sudan": {
+    "disaster_prob": 70,
+    "war_prob": 95,
+    "health_risk": 90,
+    "air_quality_risk": 80,
+    "last_updated": "2026-04-11T20:19:49.477767"
+  },
+  "South Sudan": {
+    "disaster_prob": 70,
+    "war_prob": 95,
+    "health_risk": 90,
+    "air_quality_risk": 80,
+    "last_updated": "2026-04-11T20:19:49.478258"
+  },
+  "Senegal": {
+    "disaster_prob": 8,
+    "war_prob": 23,
+    "health_risk": 15,
+    "air_quality_risk": 42,
+    "last_updated": "2026-04-11T20:19:49.478749"
+  },
+  "Solomon Islands": {
+    "disaster_prob": 28,
+    "war_prob": 6,
+    "health_risk": 56,
+    "air_quality_risk": 24,
+    "last_updated": "2026-04-11T20:19:49.479236"
+  },
+  "Sierra Leone": {
+    "disaster_prob": 18,
+    "war_prob": 22,
+    "health_risk": 42,
+    "air_quality_risk": 33,
+    "last_updated": "2026-04-11T20:19:49.479724"
+  },
+  "El Salvador": {
+    "disaster_prob": 14,
+    "war_prob": 3,
+    "health_risk": 27,
+    "air_quality_risk": 35,
+    "last_updated": "2026-04-11T20:19:49.480202"
+  },
+  "Somaliland": {
+    "disaster_prob": 33,
+    "war_prob": 24,
+    "health_risk": 32,
+    "air_quality_risk": 24,
+    "last_updated": "2026-04-11T20:19:49.480690"
+  },
+  "Somalia": {
+    "disaster_prob": 15,
+    "war_prob": 8,
+    "health_risk": 52,
+    "air_quality_risk": 27,
+    "last_updated": "2026-04-11T20:19:49.481177"
+  },
+  "Republic of Serbia": {
+    "disaster_prob": 6,
+    "war_prob": 19,
+    "health_risk": 22,
+    "air_quality_risk": 13,
+    "last_updated": "2026-04-11T20:19:49.481659"
+  },
+  "Suriname": {
+    "disaster_prob": 7,
+    "war_prob": 4,
+    "health_risk": 12,
+    "air_quality_risk": 51,
+    "last_updated": "2026-04-11T20:19:49.482214"
+  },
+  "Slovakia": {
+    "disaster_prob": 25,
+    "war_prob": 10,
+    "health_risk": 21,
+    "air_quality_risk": 25,
+    "last_updated": "2026-04-11T20:19:49.482745"
+  },
+  "Slovenia": {
+    "disaster_prob": 9,
+    "war_prob": 1,
+    "health_risk": 10,
+    "air_quality_risk": 41,
+    "last_updated": "2026-04-11T20:19:49.483242"
+  },
+  "Sweden": {
+    "disaster_prob": 29,
+    "war_prob": 20,
+    "health_risk": 22,
+    "air_quality_risk": 48,
+    "last_updated": "2026-04-11T20:19:49.483729"
+  },
+  "Swaziland": {
+    "disaster_prob": 26,
+    "war_prob": 24,
+    "health_risk": 37,
+    "air_quality_risk": 16,
+    "last_updated": "2026-04-11T20:19:49.484222"
+  },
+  "Syria": {
+    "disaster_prob": 65,
+    "war_prob": 90,
+    "health_risk": 85,
+    "air_quality_risk": 75,
+    "last_updated": "2026-04-11T20:19:49.484710"
+  },
+  "Chad": {
+    "disaster_prob": 32,
+    "war_prob": 3,
+    "health_risk": 58,
+    "air_quality_risk": 22,
+    "last_updated": "2026-04-11T20:19:49.485193"
+  },
+  "Togo": {
+    "disaster_prob": 8,
+    "war_prob": 6,
+    "health_risk": 21,
+    "air_quality_risk": 44,
+    "last_updated": "2026-04-11T20:19:49.485676"
+  },
+  "Thailand": {
+    "disaster_prob": 31,
+    "war_prob": 11,
+    "health_risk": 15,
+    "air_quality_risk": 20,
+    "last_updated": "2026-04-11T20:19:49.486174"
+  },
+  "Tajikistan": {
+    "disaster_prob": 19,
+    "war_prob": 1,
+    "health_risk": 18,
+    "air_quality_risk": 70,
+    "last_updated": "2026-04-11T20:19:49.486688"
+  },
+  "Turkmenistan": {
+    "disaster_prob": 31,
+    "war_prob": 1,
+    "health_risk": 51,
+    "air_quality_risk": 35,
+    "last_updated": "2026-04-11T20:19:49.487207"
+  },
+  "East Timor": {
+    "disaster_prob": 16,
+    "war_prob": 3,
+    "health_risk": 35,
+    "air_quality_risk": 29,
+    "last_updated": "2026-04-11T20:19:49.487689"
+  },
+  "Trinidad and Tobago": {
+    "disaster_prob": 35,
+    "war_prob": 25,
+    "health_risk": 56,
+    "air_quality_risk": 56,
+    "last_updated": "2026-04-11T20:19:49.488172"
+  },
+  "Tunisia": {
+    "disaster_prob": 32,
+    "war_prob": 23,
+    "health_risk": 53,
+    "air_quality_risk": 19,
+    "last_updated": "2026-04-11T20:19:49.488683"
+  },
+  "Turkey": {
+    "disaster_prob": 7,
+    "war_prob": 24,
+    "health_risk": 50,
+    "air_quality_risk": 25,
+    "last_updated": "2026-04-11T20:19:49.489187"
+  },
+  "Taiwan": {
+    "disaster_prob": 12,
+    "war_prob": 8,
+    "health_risk": 53,
+    "air_quality_risk": 62,
+    "last_updated": "2026-04-11T20:19:49.489682"
+  },
+  "United Republic of Tanzania": {
+    "disaster_prob": 16,
+    "war_prob": 3,
+    "health_risk": 50,
+    "air_quality_risk": 55,
+    "last_updated": "2026-04-11T20:19:49.490191"
+  },
+  "Uganda": {
+    "disaster_prob": 5,
+    "war_prob": 8,
+    "health_risk": 18,
+    "air_quality_risk": 36,
+    "last_updated": "2026-04-11T20:19:49.490694"
+  },
+  "Ukraine": {
+    "disaster_prob": 50,
+    "war_prob": 95,
+    "health_risk": 70,
+    "air_quality_risk": 50,
+    "last_updated": "2026-04-11T20:19:49.491201"
+  },
+  "Uruguay": {
+    "disaster_prob": 22,
+    "war_prob": 23,
+    "health_risk": 58,
+    "air_quality_risk": 21,
+    "last_updated": "2026-04-11T20:19:49.491705"
+  },
+  "United States of America": {
+    "disaster_prob": 9,
+    "war_prob": 24,
+    "health_risk": 37,
+    "air_quality_risk": 46,
+    "last_updated": "2026-04-11T20:19:49.492209"
+  },
+  "Uzbekistan": {
+    "disaster_prob": 7,
+    "war_prob": 11,
+    "health_risk": 32,
+    "air_quality_risk": 57,
+    "last_updated": "2026-04-11T20:19:49.492700"
+  },
+  "Venezuela": {
+    "disaster_prob": 31,
+    "war_prob": 13,
+    "health_risk": 26,
+    "air_quality_risk": 57,
+    "last_updated": "2026-04-11T20:19:49.493193"
+  },
+  "Vietnam": {
+    "disaster_prob": 11,
+    "war_prob": 25,
+    "health_risk": 24,
+    "air_quality_risk": 80,
+    "last_updated": "2026-04-11T20:19:49.493685"
+  },
+  "Vanuatu": {
+    "disaster_prob": 7,
+    "war_prob": 4,
+    "health_risk": 53,
+    "air_quality_risk": 51,
+    "last_updated": "2026-04-11T20:19:49.494176"
+  },
+  "West Bank": {
+    "disaster_prob": 8,
+    "war_prob": 24,
+    "health_risk": 32,
+    "air_quality_risk": 58,
+    "last_updated": "2026-04-11T20:19:49.494680"
+  },
+  "Yemen": {
+    "disaster_prob": 60,
+    "war_prob": 90,
+    "health_risk": 85,
+    "air_quality_risk": 75,
+    "last_updated": "2026-04-11T20:19:49.495196"
+  },
+  "South Africa": {
+    "disaster_prob": 29,
+    "war_prob": 17,
+    "health_risk": 53,
+    "air_quality_risk": 61,
+    "last_updated": "2026-04-11T20:19:49.495687"
+  },
+  "Zambia": {
+    "disaster_prob": 6,
+    "war_prob": 3,
+    "health_risk": 25,
+    "air_quality_risk": 54,
+    "last_updated": "2026-04-11T20:19:49.496180"
+  },
+  "Zimbabwe": {
+    "disaster_prob": 7,
+    "war_prob": 6,
+    "health_risk": 26,
+    "air_quality_risk": 24,
+    "last_updated": "2026-04-11T20:19:49.496671"
+  }
+}

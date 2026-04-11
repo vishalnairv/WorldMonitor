@@ -8,7 +8,8 @@ from langchain_core.output_parsers import JsonOutputParser
 from pydantic import BaseModel, Field
 from dotenv import load_dotenv
 
-load_dotenv()
+env_path = os.path.join(os.path.dirname(__file__), '.env')
+load_dotenv(dotenv_path=env_path, override=True)
 
 from tools import deep_research_tool, analyze_sentiment_classical
 from ml_pipeline import fetch_and_train_xgboost
@@ -25,6 +26,8 @@ class GraphState(TypedDict):
     confidence_score: int
     iterations: int
     history: List[str]
+    risk_stats: dict
+    risk_color: str
 
 # Define Output Schemas
 class KGRelation(BaseModel):
@@ -80,7 +83,12 @@ def extract_kg_node(state: GraphState):
     
     parser = JsonOutputParser(pydantic_object=KGExtraction)
     prompt = PromptTemplate(
-        template="Extract key socio-economic & political relationships for {country} from the text. Text: {info}\n{format_instructions}",
+        template="""Extract a high-density intelligence network for {country} from the text. 
+        You MUST extract AT LEAST 15 distinct complex relationships (socio-economic, political, alliances, kinetic conflicts). 
+        Format as node edge node.
+        Text: {info}
+        
+        {format_instructions}""",
         input_variables=["country", "info"],
         partial_variables={"format_instructions": parser.get_format_instructions()},
     )
@@ -106,21 +114,38 @@ def draft_prediction_node(state: GraphState):
         Classical ML Sentiment: {score}
         XGBoost Statistical Trend: {xgb}
         
+        System Risk Color Code: {color}
+        Raw Baseline Mechanics: {stats}
+        
         Previous Critic Feedback (if any, ADDRESS THIS): {feedback}
         
         Write your best forecast. Make sure it aligns with the XGBoost data perfectly.
+        For your output, you MUST explicitly create the following distinct SECTIONS (do not combine them):
+        
+        1. COLOR CODE JUSTIFICATION
+        Analyze the "Raw Baseline Mechanics" and explain definitively why this country was assigned the {color} risk zone today. Highlight the highest vectors (e.g., War, Disaster, Health).
+        
+        2. MARKET TRAJECTORY (1-DAY & 1-WEEK)
+        Financial and Stock proxy impact.
+        
+        3. CRITICAL SCENARIO FORECAST (1-WEEK TIMELINE)
+        Geopolitical, Societal, and Conflict-level predictions for the country itself over the next 1 week. What is the most critical scenario that could unfold?
+        
         FORMAT EXACTLY AS:
-        1 DAY PREDICTION: ...
-        1 WEEK PREDICTION: ...
+        COLOR CODE JUSTIFICATION: ...
+        MARKET TRAJECTORY: ...
+        CRITICAL SCENARIO FORECAST (1 WEEK): ...
         """,
-        input_variables=["country", "info", "score", "xgb", "feedback"]
+        input_variables=["country", "info", "score", "xgb", "feedback", "color", "stats"]
     )
     
     res = (prompt | llm).invoke({
         "country": country, "info": state.get("gathered_info", "None"),
         "score": str(state.get("sentiment_score", {})),
         "xgb": str(state.get("xgboost_forecast", {})),
-        "feedback": state.get("critic_feedback", "None. First attempt.")
+        "feedback": state.get("critic_feedback", "None. First attempt."),
+        "color": state.get("risk_color", "Unknown Region"),
+        "stats": str(state.get("risk_stats", {}))
     })
     
     return {"draft_prediction": res.content, "history": history}
