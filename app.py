@@ -10,6 +10,7 @@ import os
 from streamlit_autorefresh import st_autorefresh
 from datetime import datetime
 
+
 from agent import build_graph
 from knowledge_graph import generate_knowledge_graph_html
 from world_data import get_country_stats, calculate_aggregate_risk

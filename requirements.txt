@@ -6,7 +6,6 @@ langchain
 langchain-core
 langchain-community
 langchain-groq
-langchain-huggingface
 duckduckgo-search
 nltk
 pyvis

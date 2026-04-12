@@ -11,6 +11,7 @@ def generate_knowledge_graph_html(entities: list[dict]) -> str:
     ]
     Generates a PyVis network graph and returns the HTML string for embedding.
     """
+    
     if not entities:
         return "<div>No entities found to generate a Knowledge Graph.</div>"
 

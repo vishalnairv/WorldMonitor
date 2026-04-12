@@ -21,6 +21,7 @@ def get_proxy_symbol(country: str) -> str:
         "Australia": "EWA",
         "France": "EWQ",
     }
+    
     # Fallback to a world ETF if the country is not mapped
     for k, v in proxy_map.items():
         if k.lower() in country.lower():

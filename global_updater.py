@@ -8,6 +8,7 @@ from langchain_core.output_parsers import JsonOutputParser
 from pydantic import BaseModel, Field
 from typing import List
 
+
 from tools import search_tool, news_tool
 from world_data import load_all_stats, save_all_stats
 

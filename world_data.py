@@ -16,6 +16,7 @@ KNOWN_HOTSPOTS = {
     "Yemen": {"disaster_prob": 60, "war_prob": 90, "health_risk": 85, "air_quality_risk": 75},
 }
 
+
 def _generate_baseline(country_name: str = "") -> dict:
     """Generates random mock baseline stats, but overrides for known hotspots."""
     for key in KNOWN_HOTSPOTS:

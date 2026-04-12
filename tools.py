@@ -15,6 +15,7 @@ search_tool = DuckDuckGoSearchRun()
 news_wrapper = DuckDuckGoSearchAPIWrapper(backend="news")
 news_tool = DuckDuckGoSearchRun(api_wrapper=news_wrapper)
 
+
 def deep_research_tool(country: str) -> str:
     """
     Executes multiple distinct queries to build a robust context of the country.
