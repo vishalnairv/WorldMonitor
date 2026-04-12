@@ -8,24 +8,40 @@ try:
 except LookupError:
     nltk.download('vader_lexicon', quiet=True)
 
+from langchain_community.utilities import DuckDuckGoSearchAPIWrapper
+
 search_tool = DuckDuckGoSearchRun()
+
+news_wrapper = DuckDuckGoSearchAPIWrapper(backend="news")
+news_tool = DuckDuckGoSearchRun(api_wrapper=news_wrapper)
 
 def deep_research_tool(country: str) -> str:
     """
     Executes multiple distinct queries to build a robust context of the country.
     """
-    search_queries = [
+    news_queries = [
         f"{country} breaking political news today",
-        f"{country} stock market economy performance recent",
         f"{country} calamities disease outbreak natural disaster emergency"
     ]
     
+    general_queries = [
+        f"{country} stock market economy performance recent"
+    ]
+    
     results = []
-    for query in search_queries:
+    for query in news_queries:
+        try:
+            res = news_tool.run(query)
+            if res:
+                results.append(f"News Query: {query}\nResult: {res}\n")
+        except Exception as e:
+            results.append(f"Failed to query news '{query}': {str(e)}")
+            
+    for query in general_queries:
         try:
             res = search_tool.run(query)
             if res:
-                results.append(f"Query: {query}\nResult: {res}\n")
+                results.append(f"General Query: {query}\nResult: {res}\n")
         except Exception as e:
             results.append(f"Failed to query '{query}': {str(e)}")
             

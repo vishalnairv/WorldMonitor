@@ -156,7 +156,7 @@ def critic_evaluator_node(state: GraphState):
     history.append("Critic Reviewing Draft...")
     
     llm = get_llm(temperature=0.0)
-    if not llm: return {"confidence_score": 0, "critic_feedback": "LLM Failure"}
+    if not llm: return {"confidence_score": 0, "critic_feedback": "LLM Failure", "iterations": state.get("iterations", 0) + 1}
     
     parser = JsonOutputParser(pydantic_object=CriticEvaluation)
     prompt = PromptTemplate(

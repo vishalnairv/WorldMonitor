@@ -20,7 +20,7 @@ st.set_page_config(page_title="Deep Event Monitor & Predictor", layout="wide", p
 
 # Inject auto-refresh (runs every 5 seconds)
 if not st.session_state.get('is_scanning', False):
-    st_autorefresh(interval=5000, limit=None, key="dashboard_autorefresher")
+    st_autorefresh(interval=10000, limit=None, key="dashboard_autorefresher")
 
 # Command Center Styling
 st.markdown("""
@@ -47,7 +47,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-st.markdown(f"<div class='live-ticker-container'><span class='live-ticker'>🔴 CRITICAL SYSTEM LIVE - POLLING INTERVAL: 5000MS - T-{datetime.now().strftime('%H:%M:%S')}</span></div>", unsafe_allow_html=True)
+st.markdown(f"<div class='live-ticker-container'><span class='live-ticker'>🔴 CRITICAL SYSTEM LIVE - POLLING INTERVAL: 10000MS - T-{datetime.now().strftime('%H:%M:%S')}</span></div>", unsafe_allow_html=True)
 
 st.title("🌐 WORLD EVENT MONITOR & PREDICTOR")
 st.markdown("CLASSIFIED TIER 1 DASHBOARD. Real-time global risk aggregation and predictive intelligence.")
@@ -129,7 +129,7 @@ with col1:
 with col2:
     st.subheader("Active Subroutines")
     
-    # Persist the clicked country across fast 5-second reruns
+    # Persist the clicked country across fast 10-second reruns
     if map_data and map_data.get("last_active_drawing"):
         st.session_state['locked_target'] = map_data["last_active_drawing"].get("properties", {}).get("name")
         
@@ -168,7 +168,7 @@ with col2:
                 }
                 
                 with st.spinner(f"Neural agents parsing {clicked_country} networks..."):
-                    final_state = app_workflow.invoke(state_input)
+                    final_state = app_workflow.invoke(state_input, config={"recursion_limit": 15})
                     st.session_state['analysis_result'] = final_state
                     st_placeholder.success("DEEP SCAN COMPILED & VERIFIED.")
             except Exception as e:

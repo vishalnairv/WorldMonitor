@@ -8,7 +8,7 @@ from langchain_core.output_parsers import JsonOutputParser
 from pydantic import BaseModel, Field
 from typing import List
 
-from tools import search_tool
+from tools import search_tool, news_tool
 from world_data import load_all_stats, save_all_stats
 
 env_path = os.path.join(os.path.dirname(__file__), '.env')
@@ -26,11 +26,11 @@ class GlobalUpdate(BaseModel):
 
 def run_global_agent_scan():
     """Runs a quick global update using LangGraph / LLM for recent breaking news."""
-    print("Initiating 2-minute Global Agent Scan...")
+    print("Initiating 10-second Global Agent Scan...")
     
     # Simple query for global events
     try:
-        news = search_tool.run("global breaking news world disasters war today")
+        news = news_tool.run("global breaking news world disasters war today")
     except Exception as e:
         print(f"Search failed: {str(e)}")
         news = "No recent data available."
@@ -68,7 +68,7 @@ def run_global_agent_scan():
                 print(f"Updated global stats for {len(updates)} inferred countries.")
         except Exception as e:
             if "429" in str(e) or "rate limit" in str(e).lower():
-                print("LLM Rate Limit Hit! Simulating updates instead to maintain 5s cycle...")
+                print("LLM Rate Limit Hit! Simulating updates instead to maintain 10s cycle...")
                 _simulate_updates()
             else:
                 print(f"LLM extraction failed: {str(e)}")
@@ -87,8 +87,8 @@ def _simulate_updates():
         save_all_stats(data)
 
 if __name__ == "__main__":
-    print("Starting Global Updater Background Service (5-Sec Cycle)...")
+    print("Starting Global Updater Background Service (10-Sec Cycle)...")
     while True:
         run_global_agent_scan()
-        print("Sleeping for 5 seconds...")
-        time.sleep(5)
+        print("Sleeping for 10 seconds...")
+        time.sleep(10)
